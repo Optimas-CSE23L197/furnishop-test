@@ -9,6 +9,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
 
     <title>Furnitre</title>
+    <!-- AOS -->
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <!-- Css -->
     <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -29,9 +31,10 @@
                     <div class="nav_right">
                         <ul class="d_flex" id="menuItem">
                             <li><a href="#" class="activee">Home</a></li>
-                            <li><a href="#">About</a></li>
-                            <li><a href="#">Features</a></li>
-                            <li><a href="#">Contact</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#new">New</a></li>
+                            <li><a href="#ask-us">Ask Us</a></li>
+                            <li><a href="#feedback">Feedback</a></li>
                         </ul>
                     </div>
                 </div>
@@ -44,8 +47,8 @@
         <div class="container">
             <div class="banner_wrapper_main d_flex jc_cntn_cntr">
                 <div class="banner_wrapper">
-                    <h1>Creative Home Simplify your Furniture</h1>
-                    <p>
+                    <h1 data-aos="fade-left" data-aos-duration="600">Creative Home Simplify your Furniture</h1>
+                    <p data-aos="fade-right" data-aos-duration="600">
                         Do i have consent to record this meeting gain location,
                         root-and-<br />branch, review, nor game plan who’s the goto
                     </p>
@@ -55,7 +58,7 @@
                 </div>
             </div>
 
-            <div class="frame_wrapper">
+            <div class="frame_wrapper" data-aos="zoom-in-up" data-aos-duration="600">
                 <div class="frame d_flex">
                     <div class="box after_box first_box">
                         <h2>7</h2>
@@ -80,13 +83,13 @@
 
     <main>
         <!-- features -->
-        <section class="features">
+        <section class="features" id="about">
             <div class="container">
                 <div class="features-wrapper d_flex">
-                    <figure class="left-part">
+                    <figure class="left-part" data-aos="fade-left" data-aos-duration="600">
                         <img src="images/features_image.png" alt="feature_img.jpg" />
                     </figure>
-                    <div class="features-content">
+                    <div class="features-content" data-aos="fade-right" data-aos-duration="600">
                         <div class="features_text">
                             <h2>We Create your home more aestetic</h2>
                             <p> Furnitre power is a software as services for multiperpose
@@ -116,13 +119,13 @@
         </section>
 
         <!-- product -->
-        <section class="product">
+        <section class="product" id="new">
             <div class="product_container">
                 <div class="product_wrapper">
                     <div class="product_card">
                         <div class="product_content">
-                            <h2>New In Store Now</h2>
-                            <p>Get the latest items immediately with promo prices</p>
+                            <h2 data-aos="fade-up" data-aos-duration="600">New In Store Now</h2>
+                            <p data-aos="fade-up" data-aos-duration="700">Get the latest items immediately with promo prices</p>
                             <div class="product_btn">
                                 <a href="">Check All <i class="fa-solid fa-arrow-right-long"></i></a>
                             </div>
@@ -164,12 +167,12 @@
             <div class="container">
                 <div class="manufacture-wrapper d_flex">
                     <div class="manufacture-content">
-                        <h2>The Best Furniture Manufacturer of your choice</h2>
-                        <p>Furnitre power is a software as services for multiperpose business management system,
+                        <h2 data-aos="fade-right" data-aos-duration="600">The Best Furniture Manufacturer of your choice</h2>
+                        <p data-aos="fade-right" data-aos-duration="600">Furnitre power is a software as services for multiperpose business management system,
                             expecially for them who are running two or more business exploree the future Furnitre power
                             is a software as services \</p>
                     </div>
-                    <figure class="right-part">
+                    <figure class="right-part" data-aos="fade-up" data-aos-duration="600">
                         <img src="images/main_features.png" alt="manufacture-img">
                     </figure>
                 </div>
@@ -301,13 +304,11 @@
             </div>
         </section>
 
-
-
         <!-- Testimonial -->
-        <section class="testimonial">
+        <section class="testimonial" id="ask-us">
             <div class="container">
                 <div class="testimonial_wrapper d_flex">
-                    <div class="testimonial_left">
+                    <div class="testimonial_left" data-aos="fade-right" data-aos-duration="600">
                         <h2>What people are saying about us</h2>
                         <div class="coustomer_wrapper d_flex item_center">
                             <figure class="coustomer_img_wrapper">
@@ -327,7 +328,7 @@
                             <i class="fa-solid fa-arrow-right"></i>
                         </div>
                     </div>
-                    <div class="testimonial_right">
+                    <div class="testimonial_right" data-aos="fade-left" data-aos-duration="600">
                         <figure>
                             <img src="images/client_image.png" alt="testimonial_img" />
                         </figure>
@@ -338,7 +339,7 @@
 
 
         <!-- Cta -->
-        <section class="cta" style="background-image: url(images/cta_image.jpg)">
+        <section class="cta" style="background-image: url(images/cta_image.jpg)" id="feedback">
             <div class="container">
                 <div class="cta_content_wrapper d_flex">
                     <div class="cta_content">
@@ -359,7 +360,7 @@
 
 
     <!-- footer -->
-    <footer>
+    <footer style="position: relative;">
         <div class="container">
             <div class="footer_wrapper_main">
                 <div class="footer_top_part d_flex jc_space_btwn">
@@ -437,10 +438,29 @@
                 <div class="copyright">
                     <p>&#169;NameBrand 2022 - All Rights Reserved</p>
                 </div>
+
+                <!-- scroll to top button -->
+                 <div class="scroll-to-top" id="scroll-btn">
+                    <i class="fa-solid fa-arrow-up"></i>
+                 </div>
             </div>
         </div>
     </footer>
 
+
+    <!-- AOS cdn -->
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- AOS init -->
+     <script>
+        AOS.init({
+            once: true
+        });
+     </script>
+    <!-- jquery cdn -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- owl crousal cdn -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- main js file -->
     <script src="js/script.js"></script>
 </body>
 </html> 
